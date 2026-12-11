@@ -1,0 +1,24 @@
+{
+    "manifest_version": 3,
+    "name": "YTM Auto Disliker",
+    "version": "1.0",
+    "description": "Автоматически ставит дизлайк трекам с неоригинальными версиями в YouTube Music.",
+    "permissions": [
+        "activeTab",
+        "scripting"
+    ],
+    "host_permissions": [
+        "*://music.youtube.com/*"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "*://music.youtube.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ]
+}
