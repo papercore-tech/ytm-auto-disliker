@@ -29,7 +29,7 @@ sped up, phonk, reverb, version, shadow`
 
 1. Скачайте репозиторий: нажмите зелёную кнопку **Code → Download ZIP** и распакуйте архив в любую папку. Либо клонируйте:
    ```bash
-   git clone https://github.com/ВАШ_ЛОГИН/ytm-auto-disliker.git
+   git clone https://github.com/papercore-tech/ytm-auto-disliker.git
 2. Откройте Chrome и перейдите по адресу chrome://extensions/.
 
 3. Включите «Режим разработчика» (переключатель в правом верхнем углу).
